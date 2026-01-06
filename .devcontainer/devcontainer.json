@@ -1,0 +1,6 @@
+{
+  "name": "Cpp",	
+  "dockerComposeFile": "../compose.yml",
+	"service": "dev",
+  "workspaceFolder": "/workspace"
+}

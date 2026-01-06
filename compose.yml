@@ -1,0 +1,12 @@
+services:
+  # dev
+  dev:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: dev_container-cpp
+    volumes:
+      - type: bind
+        source: ./
+        target: /workspace/
+    command: sleep infinity
